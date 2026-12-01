@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+agent/node_modules/
+dashboard/node_modules/
+
+# Build outputs
+agent/dist/
+dashboard/.next/
+dashboard/out/
+
+# Local run artifacts (paper ledger, audit log, kill-switch state) — never commit
+agent/data/*.json
+agent/data/*.jsonl
+!agent/data/.gitkeep
+
+# Secrets — never commit, ever
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
